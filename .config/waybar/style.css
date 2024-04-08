@@ -1,7 +1,9 @@
+@import url('file:///home/elis/.cache/wal/colors-waybar.css');
+
 * {
 	border-radius: 0;
 	transition: all 0.5s ease;
-	color: #c0caf5;
+	color: @foreground;
 	all: unset;
 	font-family: 'GohuFont11 Nerd Font Mono'
 }
@@ -13,8 +15,8 @@ window {
 .modules-left,
 .modules-center,
 .modules-right {
-	background: #1a1b26;
-	border: 2px solid #7dcfff;
+	background: @background;
+	border: 2px solid @color12;
 	border-radius: 100px;
 	padding: 0 0;
 }
@@ -38,40 +40,34 @@ window {
 }
 
 #workspaces>button.empty {
-	color: #565f89;
+	color: @color8;
 }
+
 #workspaces>button.urgent {
-	color: #f7768e;
+	color: @color2;
 }
+
 #workspaces>button.active {
-	color: #7dcfff;
+	color: @color1;
 }
 
 #workspaces>button {
-	color: #c0caf5;
+	color: @foreground;
 	font-size: 20px;
 	transition: all 0.3s ease;
-	margin:0 2.5px
+	margin: 0 2.5px
 }
 
 #workspaces {
 	padding: 10px 0;
 }
 
-#image,
-#custom-player {
-	background-color: #292e42;
-}
 
-#image {
-	padding-left: 10px;
-	border-radius: 100px 0 0 100px;
-}
-
-#custom-player {
-	border-radius: 0 100px 100px 0;
-	padding-right: 10px;
-	margin-right: 10px;
+#group-player {
+	background-color: @color1;
+	border-radius: 16px 100px 100px 16px;
+	padding: 0 16px;
+	margin: 2px 2px 2px 1px
 }
 
 #cava {
@@ -90,15 +86,101 @@ window {
 	padding: 2.5px 15px;
 	border-radius: 100px;
 	margin: 2.5px;
-	background: #292e42;
+	background: @color1;
 }
 
-#custom-volume,
-#custom-cpu,
-#custom-memory,
-#custom-disk {
-	font-family: sans-serif;
-	letter-spacing: -4px;
-	margin: 0 5px;
-	padding: 0 10px;
+#custom-infolabel {
+	font-size: 28px;
+}
+
+#tray {
+	padding: 2px;
+	background: @color1;
+	margin: 2px 1px 2px 2px;
+	border-radius: 100px 16px 16px 100px;
+}
+
+#win {
+	padding: 2px 7px;
+	margin: 2px 2px 2px 1px;
+	background-color: @color1;
+	border-radius: 16px 100px 100px 16px;
+}
+
+#window {
+	color:@foreground;
+}
+
+#window.win2 {
+	color: @foreground;
+	opacity:0.7;
+}
+
+#group-info {
+	background: @color1;
+	margin: 2px 2px 2px 5px;
+	padding: 0 5px;
+	padding-right: 0;
+	border-radius: 16px 100px 100px 16px;
+}
+
+#custom-infolabel {
+	padding-right:5px;
+}
+
+#pulseaudio {
+	background-color:@color2;
+	padding:0 10px;
+	margin:1px;
+	border-radius:100px 16px 16px 100px;
+}
+#cpu {
+	background-color:@color3;
+	padding:0 10px;
+	margin:1px;
+	border-radius:3.5px;
+}
+#memory {
+	background-color:@color4;
+	padding:0 10px;
+	margin:1px;
+	border-radius:3.5px;
+}
+#battery {
+	background-color:@color7;
+	padding:0 10px;
+	margin:1px;
+	border-radius:3.5px;
+}
+
+#disk {
+	background-color:@color5;
+	padding:0 10px;
+	margin:1px;
+	border-radius:16px 100px 100px 16px;
+}
+
+#custom-wal {
+	background-color:@color6;
+	padding:0 10px;
+	margin:2px 1px 2px 2px;
+	border-radius:100px 16px 16px 100px;
+	font-size:20px;
+}
+
+#custom-sback,
+#custom-playpause,
+#custom-sfw {
+	margin:8px 2px;
+	border-radius:3.5px;
+	padding:2px 8px;
+}
+#custom-sback {
+	background:@color3;
+}
+#custom-playpause {
+	background:@color4;
+}
+#custom-sfw {
+	background:@color5;
 }
